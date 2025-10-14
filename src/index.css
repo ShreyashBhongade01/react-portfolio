@@ -1,0 +1,132 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f1f1;
+  color: #5a4a42;
+  line-height: 1.6;
+}
+
+/* --- Navbar Styles --- */
+.navbar {
+  background-color: #d4a373;
+  text-align: center;
+  padding: 1rem;
+}
+
+.nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: #b5835a;
+}
+
+.nav-link.active {
+  background-color: #9c6644;
+  font-weight: bold;
+}
+
+/* --- Main Content Styles --- */
+.container {
+  padding: 20px 40px;
+  max-width: 900px;
+  margin: 20px auto;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.container h2 {
+  color: #d4a373;
+  margin-bottom: 20px;
+}
+
+/* --- Home Page Styles --- */
+.header {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #fdf6f0;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid #d4a373;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #9c6644;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.card h3 {
+  color: #d4a373;
+  margin-bottom: 10px;
+}
+
+/* --- Skills & Hobbies List Styles --- */
+.list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.list li {
+  background-color: #f0e6da;
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+/* --- Footer Styles --- */
+.footer {
+  background-color: #6d5f57;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.footer a {
+  color: #ffffff;
+  margin: 0 10px;
+}
+
+/* --- Responsive Design --- */
+@media (min-width: 768px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
